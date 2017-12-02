@@ -12,3 +12,7 @@
 ### Other Resources
 * [@schallhh's OSU-CS Scheduler](https://hschallh.github.io/cs-scheduler/)
 * [@MJGrant's OSU Course Explorer](https://osu-cs-course-explorer.com/)
+
+## Files
+* [New Electives](https://github.com/nathanperkins/OSUOnlineCS/raw/master/Resources/New%20Electives.pdf) (pdf download)
+
