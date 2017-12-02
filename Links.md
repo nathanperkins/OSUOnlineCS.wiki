@@ -14,5 +14,5 @@
 * [@MJGrant's OSU Course Explorer](https://osu-cs-course-explorer.com/)
 
 ## Files
-* [New Electives](https://github.com/nathanperkins/OSUOnlineCS/raw/master/Resources/New%20Electives.pdf) (pdf download)
+* [New Electives 2016](https://github.com/nathanperkins/OSUOnlineCS/raw/master/Resources/New%20Electives.pdf) (pdf download)
 
