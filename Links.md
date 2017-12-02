@@ -5,6 +5,7 @@
 
 ### OSU
 * [eCampus CS Homepage](http://ecampus.oregonstate.edu/online-degrees/undergraduate/computer-science/)
+* [Degree Tracks](http://ecampus.oregonstate.edu/online-degrees/undergraduate/computer-science/tracks.htm)
 * [MyOSU](https://myosu.oregonstate.edu/)
 * [Peer Tutoring Request Form](https://docs.google.com/forms/d/e/1FAIpQLScTc8DSE0Fx8Tx_Ae_F9xOgLbaxMygoQhA7nU0GLECoQkEmpA/viewform?c=0&w=1)
 
