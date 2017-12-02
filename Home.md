@@ -7,7 +7,7 @@ Welcome to the OSUOnlineCS wiki!
 
 ### OSU
 * [eCampus CS Homepage](http://ecampus.oregonstate.edu/online-degrees/undergraduate/computer-science/)
-* [MyOSU](myosu.oregonstate.edu/)
+* [MyOSU](https://myosu.oregonstate.edu/)
 
 ### Other Resources
 * [schallhh's OSU-CS Scheduler](https://hschallh.github.io/cs-scheduler/)
