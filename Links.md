@@ -10,4 +10,5 @@
 * [Peer Tutoring Request Form](https://docs.google.com/forms/d/e/1FAIpQLScTc8DSE0Fx8Tx_Ae_F9xOgLbaxMygoQhA7nU0GLECoQkEmpA/viewform?c=0&w=1)
 
 ### Other Resources
-* [schallhh's OSU-CS Scheduler](https://hschallh.github.io/cs-scheduler/)
+* [@schallhh's OSU-CS Scheduler](https://hschallh.github.io/cs-scheduler/)
+* [@mandi018's OSU Course Explorer](https://osu-cs-course-explorer.com/)
