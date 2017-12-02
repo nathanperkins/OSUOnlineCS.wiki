@@ -1,5 +1,5 @@
 ### Online Communities
-* [OSU Online CS Community](https://www.reddit.com/r/OSUOnlineCS/)
+* [Reddit OSU Online CS Community](https://www.reddit.com/r/OSUOnlineCS/)
 * [Slack OSU Online CS Community](https://osu-cs.slack.com)
 * [OSUOnlineCS Wiki](https://github.com/nathanperkins/OSUOnlineCS/wiki)
 
