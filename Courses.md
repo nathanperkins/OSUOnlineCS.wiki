@@ -1,20 +1,29 @@
 ## Course Listing
-### Required Courses
+### Math
+225 is required for 261, which opens a lot of courses. Take it in your first or second semester.
+* [CS 225 - DISCRETE STRUCTURES IN COMPUTER SCIENCE](CS-225)
+
+### CS Core Courses
+Completing these core classes will satisfy prereqs for all required courses, except 340 and 466.
 * [CS 161 - INTRODUCTION TO COMPUTER SCIENCE I](CS-161)
 * [CS 162 - INTRODUCTION TO COMPUTER SCIENCE II](CS-162)
-* [CS 165 - ACCELERATED INTRODUCTION TO COMPUTER SCIENCE](CS-165)
-* [CS 225 - DISCRETE STRUCTURES IN COMPUTER SCIENCE](CS-225)
+* [CS 165 - ACCELERATED INTRODUCTION TO COMPUTER SCIENCE](CS-165) (replaces both CS 161 and CS 162)
 * [CS 261 - DATA STRUCTURES](CS-261)
 * [CS 271 - COMPUTER ARCHITECTURE AND ASSEMBLY LANGUAGE](CS-271)
+
+### CS Upper Courses
+Except as noted, these classes are all open once you've completed the core classes above.
 * [CS 290 - Web Development](CS-290)
-* [CS 340 - Databases](CS-340)
+* [CS 325 - ANALYSIS OF ALGORITHMS](CS-325)
+* [CS 340 - Databases](CS-340) (coreq: 290)
 * [CS 344 - Operating Systems](CS-344)
 * [CS 361 - Software Engineering I](CS-361)
 * [CS 362 - Software Engineering II](CS-362)
 * [CS 372 - Computer Networks](CS-372)
-* [CS 466 - Capstone Project](CS-466)
+* [CS 466 - Capstone Project](CS-466) (prereq: 361)
 
 ### Electives (pick two)
+Check course pages for prereqs.
 * [CS 352 - Usability Engineering](CS-352)
 * [CS 373 - Defense Against the Dark Arts](CS-373)
 * [CS 464 - Open Source Development](CS-464)
