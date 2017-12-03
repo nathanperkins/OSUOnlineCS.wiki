@@ -4,7 +4,7 @@
 * [CS 225 - DISCRETE STRUCTURES IN COMPUTER SCIENCE](CS-225)
 
 ### CS Required Core Courses
-Completing these core classes will satisfy prereqs for all required courses, except 340 and 466.
+Completing these core classes will satisfy prereqs for all required courses, except 466.
 * [CS 161 - INTRODUCTION TO COMPUTER SCIENCE I](CS-161)
 * [CS 162 - INTRODUCTION TO COMPUTER SCIENCE II](CS-162) (prereq: 161)
 * [CS 165 - ACCELERATED INTRODUCTION TO COMPUTER SCIENCE](CS-165) (replaces both CS 161 and CS 162)
