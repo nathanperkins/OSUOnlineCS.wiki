@@ -1,3 +1,3 @@
-Welcome to the OSUOnlineCS wiki!
+Welcome to the OSUOnlineCS wiki! Feel free to contribute resources and information about classes.
 
-Please use the sidebar to navigate.
+**DO NOT SUBMIT ANY COURSE MATERIALS OR OTHER RESTRICTED MATERIALS**
