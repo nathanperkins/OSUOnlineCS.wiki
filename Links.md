@@ -12,7 +12,3 @@
 ### Other Resources
 * [@schallhh's OSU-CS Scheduler](https://hschallh.github.io/cs-scheduler/)
 * [@MJGrant's OSU Course Explorer](https://osu-cs-course-explorer.com/)
-
-### Files
-* Add here
-
