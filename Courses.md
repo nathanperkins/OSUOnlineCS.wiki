@@ -26,6 +26,6 @@ Except as noted, these classes are all open once you've completed the core class
 * [CS 352 - Usability Engineering](CS-352) (prereq: 161 or 165)
 * [CS 373 - Defense Against the Dark Arts](CS-373) (prereq: 340, 344 and 372)
 * [CS 464 - Open Source Development](CS-464) (prereq: 261 or 361)
-* [CS 475 - Parallel Programming](CS-475) (prereq: 261, ask for override)
+* [CS 475 - INTRODUCTION TO PARALLEL PROGRAMMING](CS-475) (prereq: 261, ask for override)
 * [CS 496 - Mobile and Cloud Development](CS-496) (prereq: 344)
 
