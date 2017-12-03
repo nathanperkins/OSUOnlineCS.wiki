@@ -1,6 +1,6 @@
 ### Navigation
 * [Home](..)
-* [Common Links](Links)
+* [Links](Links)
 * [Courses](Courses)
 * [FAQ](FAQ)
 * [Contribution Guide](Contribution-Guide)
