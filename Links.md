@@ -2,6 +2,7 @@
 * [Reddit OSU Online CS Community](https://www.reddit.com/r/OSUOnlineCS/)
 * [Slack OSU Online CS Community](https://osu-cs.slack.com)
 * [OSUOnlineCS Wiki](https://github.com/nathanperkins/OSUOnlineCS/wiki)
+* [Google+ Prospective Student Community](https://plus.google.com/communities/105466708464557176573)
 
 ### OSU
 * [eCampus CS Homepage](http://ecampus.oregonstate.edu/online-degrees/undergraduate/computer-science/)
