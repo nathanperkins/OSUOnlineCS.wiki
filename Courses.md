@@ -1,7 +1,7 @@
 ## Course Listing
 ### Required Courses
-* CS 161 - Intro I
-* CS 162 - Intro II
+* CS 161 - Introduction to Computer Science I
+* CS 162 - Introduction to Computer Science II
 * [CS 165 - ACCELERATED INTRODUCTION TO COMPUTER SCIENCE](CS-165)
 * CS 261 - Data Structures
 * CS 271 - Assembly
