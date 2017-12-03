@@ -8,7 +8,7 @@ Completing these core classes will satisfy prereqs for all required courses, exc
 * [CS 161 - INTRODUCTION TO COMPUTER SCIENCE I](CS-161)
 * [CS 162 - INTRODUCTION TO COMPUTER SCIENCE II](CS-162) (prereq: 161)
 * [CS 165 - ACCELERATED INTRODUCTION TO COMPUTER SCIENCE](CS-165) (replaces both CS 161 and CS 162)
-* [CS 261 - DATA STRUCTURES](CS-261) (prereq: 225 and 162 or 225 and 165)
+* [CS 261 - DATA STRUCTURES](CS-261) (prereq: 225 and [162 or 165])
 * [CS 271 - COMPUTER ARCHITECTURE AND ASSEMBLY LANGUAGE](CS-271) (prereq: 161 or 165)
 
 ### CS Required Upper Courses
