@@ -12,7 +12,7 @@ Completing these core classes will satisfy prereqs for all required courses, exc
 * [CS 271 - COMPUTER ARCHITECTURE AND ASSEMBLY LANGUAGE](CS-271) (prereq: 161 or 165)
 
 ### CS Required Upper Courses
-Except as noted, these classes are all open once you've completed the core classes above.
+Except as noted, these classes are all open once you've completed the core classes above. 290 can be taken right after 162/165, if desired.
 * [CS 290 - Web Development](CS-290)
 * [CS 325 - ANALYSIS OF ALGORITHMS](CS-325)
 * [CS 340 - Databases](CS-340) (coreq: 290)
