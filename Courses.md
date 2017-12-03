@@ -3,7 +3,7 @@
 225 is required for 261, which opens a lot of courses. Take 225 in your first or second semester.
 * [CS 225 - DISCRETE STRUCTURES IN COMPUTER SCIENCE](CS-225)
 
-### CS Core Courses
+### CS Required Core Courses
 Completing these core classes will satisfy prereqs for all required courses, except 340 and 466.
 * [CS 161 - INTRODUCTION TO COMPUTER SCIENCE I](CS-161)
 * [CS 162 - INTRODUCTION TO COMPUTER SCIENCE II](CS-162) (prereq: 161)
@@ -11,7 +11,7 @@ Completing these core classes will satisfy prereqs for all required courses, exc
 * [CS 261 - DATA STRUCTURES](CS-261) (prereq: 225 and 162 or 225 and 165)
 * [CS 271 - COMPUTER ARCHITECTURE AND ASSEMBLY LANGUAGE](CS-271) (prereq: 161 or 165)
 
-### CS Upper Courses
+### CS Required Upper Courses
 Except as noted, these classes are all open once you've completed the core classes above.
 * [CS 290 - Web Development](CS-290)
 * [CS 325 - ANALYSIS OF ALGORITHMS](CS-325)
