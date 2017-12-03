@@ -1,6 +1,6 @@
 ## Course Listing
 ### Math
-225 is required for 261, which opens a lot of courses. Take it in your first or second semester.
+225 is required for 261, which opens a lot of courses. Take 225 in your first or second semester.
 * [CS 225 - DISCRETE STRUCTURES IN COMPUTER SCIENCE](CS-225)
 
 ### CS Core Courses
