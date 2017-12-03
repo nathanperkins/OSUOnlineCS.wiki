@@ -1,8 +1,9 @@
 ## Course Listing
 ### Required Courses
-* CS 161 - Introduction to Computer Science I
-* CS 162 - Introduction to Computer Science II
+* [CS 161 - INTRODUCTION TO COMPUTER SCIENCE I](CS-161)
+* [CS 162 - INTRODUCTION TO COMPUTER SCIENCE II](CS-162)
 * [CS 165 - ACCELERATED INTRODUCTION TO COMPUTER SCIENCE](CS-165)
+* [CS 225 - DISCRETE STRUCTURES IN COMPUTER SCIENCE](CS-225)
 * CS 261 - Data Structures
 * CS 271 - Assembly
 * CS 290 - Web Development
