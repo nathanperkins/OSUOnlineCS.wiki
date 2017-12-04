@@ -20,7 +20,7 @@ Except as noted, these classes are all open once you've completed the core class
 * [CS 361 - Software Engineering I](CS-361)
 * [CS 362 - Software Engineering II](CS-362)
 * [CS 372 - Computer Networks](CS-372)
-* [CS 466 - Capstone Project](CS-466) (prereq: 361)
+* [CS 467 - Online Capstone Project](CS-467) (prereq: 361)
 
 ### Electives (pick two)
 * [CS 352 - Usability Engineering](CS-352) (prereq: 161 or 165)
